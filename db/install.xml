@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--Este archivo crea la tabla para guardar el tiempo de los usuarios en el bloque de tiempo-->
+<XMLDB PATH="blocks/time_tracker/db" VERSION="20231027" COMMENT="Tabla para guardar el tiempo">
+  <TABLES>
+    <TABLE NAME="block_time_tracker" COMMENT="Tiempo por usuario">
+      <FIELDS>
+        <!-- Id, usuarioID y tiempo -->
+        <FIELD NAME="id" TYPE="int" LENGTH="10" NOTNULL="true" SEQUENCE="true" />
+        <FIELD NAME="userid" TYPE="int" LENGTH="10" NOTNULL="true" SEQUENCE="false" />
+        <FIELD NAME="timespent" TYPE="int" LENGTH="10" NOTNULL="true" DEFAULT="0" SEQUENCE="false" />
+      </FIELDS>
+      <KEYS>
+        <KEY NAME="primary" TYPE="primary" FIELDS="id" />
+      </KEYS>
+    </TABLE>
+  </TABLES>
+</XMLDB>
